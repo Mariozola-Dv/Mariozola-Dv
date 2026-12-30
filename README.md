@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mário Mariano Zola 👋
 
-<!--
-**Mariozola-Dv/Mariozola-Dv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇦🇴 Information Technology Student | Angola
 
-Here are some ideas to get you started:
+I am passionate about technology,
+software development, artificial intelligence
+and digital innovation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🎓 Information Systems Management Student
+- 💻 Interested in Software Development
+- 🤖 Exploring Artificial Intelligence
+- 🔐 Interested in Cybersecurity
+- 🚀 Developer of the GEKUMBO project
+
+## Areas of Interest
+- Information Technology
+- Software Development
+- Database Management
+- Artificial Intelligence
+- Cybersecurity
+
+## Location
+Luanda, Angola
+
+## Connect with me
+LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/m%C3%A1rio-zola-086b7b409/)
